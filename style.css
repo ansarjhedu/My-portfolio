@@ -1,0 +1,472 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: rgba(3,3,36);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
+html{
+    scroll-behavior: smooth;
+}
+li{
+    list-style: none;
+}
+/* Navbar */
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0b0b0bc5;
+    padding: 10px 50px 0px 50px;
+}
+.logo{
+    margin-left: 70px;
+}
+.logo img{
+    border-radius:100px;
+    width:50px;
+    height:50px;
+}
+nav ul{
+    display: flex;
+    gap: 5vw;
+    
+}
+nav ul a{
+    text-decoration: none;
+    color: white;
+    
+}
+nav ul li{
+    list-style: none;
+    font-size:medium ;
+    position: relative;
+    
+}
+nav ul li::after{
+  content: '';
+  width: 0;
+  height: 3px;
+  background-color: #ff004f;
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  transition: width 0.5s;
+}
+nav ul li:hover::after{
+    width: 100%;
+}
+#open{
+    display: none;
+}
+#close{
+    display: none;
+}
+/* First Section */
+.intro{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin:100px 0px 10px 0px;
+   
+}
+.intro > div{
+    width: 30%;
+
+}
+.left{
+    font-size: 2rem;
+    padding: 20px 0px;
+}
+strong{
+ color: rgba(240, 13, 240, 0.934);
+}
+.intro img{
+    width: 20%;
+    border-radius: 20px;
+}
+#element{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:  rgba(240, 13, 240, 0.934);
+}
+hr{
+    margin: 1.5rem 5rem;
+}
+/* about */
+.About{
+   padding: 80px 150px;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.user{
+    flex-basis: 35%;
+}
+.user img{
+    width: 110%;
+    height: 85vh;
+    border-radius: 10px;
+}
+.about{
+    font-size: small;
+    flex-basis: 60%;
+
+}
+.about h1{
+   font-weight: bold;
+   font-size: x-large;
+   padding: 10px;
+}
+.about p{
+    font-size: medium;
+    color: gray;
+}
+.tab{
+    display: flex;
+    margin: 10px 20px;
+    gap: 4rem;
+}
+.links{
+   position: relative;
+   cursor: pointer;
+}
+.links::after{
+    content:'';
+    width: 0;
+    height: 3px;
+    background-color: #ff004f;
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    transition: 0.5s;
+}
+.links.active::after{
+    width: 100%;
+}
+.contents{
+    margin: 20px 20px;
+    display: none;
+    color: grey;
+}
+.contents h3{
+    color: rgb(108, 107, 107);
+    font-size: small;
+    padding-bottom: 10px;
+}
+.contents p{
+    margin-bottom:20px;
+    font-size:small;
+}
+.items li{
+    list-style: none;
+    margin-top: 8px;
+}
+.contents.active-tab{
+    display: block;
+}
+/* services */
+.Services{
+   padding: 30px 0;
+}
+.services-list{
+    display: grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px, 1fr));
+    gap: 40px;
+    margin: 20px;
+
+}
+.title{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 10px;
+   
+}
+.services-list p{
+    font-size: small;
+}
+.services-list h3{
+    font-size: 35px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.services-list div{
+    padding: 40px;
+    font-weight: 300;
+    font-size: 13px;
+    border-radius: 10px;
+    background-color: #252424ce;
+    padding: 30px;
+    transition: background-color 0.5s, transform 0.5s;
+    color: rgba(214, 211, 211, 0.817);
+}
+.services-list div i{
+    font-size: 30px;
+    margin-bottom: 10px;
+    margin-left: 70px;
+}
+.services-list div:hover{
+  background-color:  #0033ff;
+  transform: translateY(-10px);
+  color: white;
+}
+/* portfolio */
+.portfolio{
+    padding: 30px 0;
+ }
+ .title1{
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 1rem;
+ }
+ .work-list{
+    display: grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px, 1fr));
+    gap: 40px;
+    margin: 20px;
+
+}
+.work{
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    
+}
+.work img{
+    width: 100%;
+    height: 25rem;
+    display: block;
+    border-radius:10px ;
+    transition: transform 0.5s;
+ 
+}
+.layer{
+    width: 100%;
+    height: 0%;
+    border-radius: 10px;
+    background: linear-gradient(rgba(0,0,0,0.6),#0033ff );
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    transition: height 0.5s;
+    
+}
+.work:hover img{
+    transform: scale(1.1);
+}
+.work:hover .layer{
+    height: 100%;
+}
+.row1{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+/* Contact */
+.contact{
+    margin: 100px 100px;
+}
+.contact-left{
+    flex-basis: 35%;
+    
+}
+.contact-left p{
+    padding: 20px 5px;
+    
+}
+.contact-left p i{
+  color: #ff004f;
+    font-size: larger;
+}
+.contact-right{
+    flex-basis: 65%;
+}
+#confirmation{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    margin-top: 10px;
+    color: green;
+    display: block;
+}
+.icons{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: #ff004f;
+    font-size: larger;
+    margin-top: 20px;
+    
+}
+.icons a{
+    cursor: pointer;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.form input{
+    height: 3vh;
+    border-radius:10px ;
+    padding: 10px;
+    background-color: rgba(46, 38, 38, 0.925);
+    outline: none;
+    color: white;
+}
+textarea{
+    border-radius:10px ;
+    padding: 10px;
+    background-color: rgba(44, 39, 39, 0.874);
+    outline: none;
+    color: white;
+}
+button{
+    width: 10rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    height: 7vh;
+    border-radius: 50px;
+    background-color: rgb(243, 11, 11);
+}
+.footer{
+   display: flex;
+   justify-content:center;
+   align-items: center;
+    margin: 10px 0px;
+    background-color: rgb(35, 34, 37);
+    height:6vh;
+}
+@media only screen and (max-width:600px){
+    nav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #0b0b0bc5;
+        width: 125%;
+    }
+     nav ul{
+        background-color:black;
+        position: fixed;
+        width: 40%;
+        height: 100vh;
+        color: white;
+        top: 0;
+        right: -100%;
+        padding-top: 50px;
+        flex-direction: column;
+        z-index: 2;
+        transition: right 0.5s;
+    }
+    nav ul a{
+        margin-top: 20px;
+    }
+    nav ul a li{
+        position: absolute;
+        right: 20px;
+        margin-top: 30px;
+        font-size: larger;
+        font-weight: bold;
+    }
+    #close{
+        display: block;
+        position: absolute;
+        top: 30px;
+        right: 20px;
+        font-size: x-large;
+    }
+    #open{
+        display: block;
+        font-size: x-large;
+        margin-bottom: 10px;
+        position: relative;
+        right: -50px;
+    }
+    .logo{
+        margin-left: 20px;
+    }
+    
+    .left{
+        font-size: 2rem;
+        padding: 10px 0px;
+    }
+    .intro > div {
+        width: 50%;
+        font-size: 1.5rem;
+    }
+    .intro {
+        margin: 37px 28px 10px 14px;
+        width: 150%;
+    }
+    .user {
+        flex-basis: 55%;
+    }
+    .user img {
+        width: 300%;
+        height: 50vh;
+        border-radius: 10px;
+    }
+   
+    .About {
+        padding: 80px 20px;
+    }
+    .about h1 {
+        text-align: center;
+        width: 120%;
+    }
+    .about p {
+        width: 160%;
+    }
+    .contact-left {
+       flex-basis: unset;
+    }
+    .contact {
+        margin: 50px 50px;
+    }
+    .row1 {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+    } 
+    hr{
+        margin: 1.5rem 0;
+        width: 150%;
+    }
+    .Services{
+        width: 120%;
+    }
+    .services-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 40px;
+        margin: 20px 100px;
+        width: 95%;
+    }
+    .title {
+        width: 140%;
+    }
+    .portfolio{
+        width: 150%;
+    }
+    .contact {
+        margin: 50px 30px;
+        width: 135%;
+    }
+    .footer {
+        width: 153%;
+    }
+}

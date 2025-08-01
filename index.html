@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ansar Jhedu-Full stack web developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+</head>
+<body>
+    <nav>
+        <div class="logo"><img src="ansar.jpg" alt=""></div>
+        <ul id="nav">
+            <a href="#Home"><li>Home</li></a>
+            <a href="#About"><li>About</li></a>
+           <a href="#Portfolio"><li>Portfolio</li></a> 
+           <a href="#Contact"> <li>Contact</li></a>
+           <li id="close"><i class="fa fa-xmark"></i></li>
+        </ul>
+        <div id="open"><i class="fa fa-bars"></i></div>
+    </nav>
+    <section class="intro" id="Home">
+        <div class="left">Hi, My Name Is <strong>Ansar</strong>
+            <div>And I am a passionate</div>
+            <span id="element"></span>
+        </div>
+            <img src="ansar.jpg" alt="">
+    </section>
+    <hr>
+    <section class="About" id="About">
+        <div class="row">
+            <div class="user"><img src="User.jpg" alt=""></div>
+            <div class="about">
+                <div>
+                    <h1>About Me</h1>
+                    <p>With a BSIT degree and a passion for crafting exceptional digital experiences, I am a skilled full-stack web developer proficient in both front-end and back-end development. My expertise lies in seamlessly blending creativity and technical prowess to build robust, scalable, and user-centric web applications.
+                        I am eager to contribute my skills to a dynamic team and build innovative web applications that exceed expectations..</p>
+                    </div>
+                    <div class="tab">
+                        <!-- <div class="links " id="skills">Skills</div>
+                        <div class="links active" id="education">Education</div>
+                        <div class="links" id="experience">Experience</div> -->
+                        <div class="links " onclick="openTab('skills')">Skills</div>
+                        <div class="links active" onclick="openTab('education')">Education</div>
+                        <div class="links"onclick="openTab('experience')">Experience</div>
+                    </div>
+                    <!-- <div class="contents " id="skills-tab"> -->
+                        <div class="contents " id="skills">
+                        <ul class="items">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>Bootstrap</li>
+                            <li>Tailwind CSS</li>
+                            <li>Express.js</li>
+                            <li>Node.js</li>
+                            <li>React.js</li>
+                            <li>Redux.js</li>
+                            <li>Next.js</li>
+                        </ul>
+                    </div>
+                    <!-- <div class="contents active-tab" id="education-tab"> -->
+                        <div class="contents active-tab" id="education">
+                        <div>
+                            <h3>BSIT<br><span style="font-size: smaller;">2023-continue</span></h3>
+                            <p>University Of Education Lahore</p>
+                        </div>
+                        <div>
+                            <h3>HSSC<br><span style="font-size: smaller;">2020-2022</span></h3>
+                            <p>Punjab College Vehari</p>
+                        </div>
+                        <div>
+                            <h3>SSC<br><span style="font-size: smaller;">2018-2020</span></h3>
+                            <p>Model Hihger Secondary School</p>
+                        </div>
+                    </div>
+                    <!-- <div class="contents" id="experience-tab"> -->
+                        <div class="contents" id="experience">
+                       <p id="experinece">I have spent a year at EVS Institute Lahore as a Full Stack Web Developer. The comprehensive curriculum covered everything from HTML, CSS, and JavaScript to backend frameworks like Node.js and Express.js. Hands-on projects, such as a Spotify clone, an e-commerce website, and a portfolio website, helped solidify my understanding. I also gained experience building landing pages and a password manager that securely stored user information. These projects provided valuable opportunities to apply my knowledge and develop real-world skills, preparing me for the challenges of professional development. The supportive learning environment and strong emphasis on practical skills made my journey at EVS a valuable experience.</p>
+                    </div>
+            </div>  
+        </div>
+    </section>
+    <section class="Services">
+      <div class="container">
+        <h2 class="title">My Services</h2>
+      <div class="services-list">
+       <div>
+        <i class="fa fa-code"></i>
+        <h3> Web Design</h3>
+        <p>Web Design is the process of creating visually appealing and functional websites. It involves planning, designing, and building the structure and layout of a website, as well as creating the content and programming that makes it work.</p>
+       </div>
+       <div>
+        <i class="fa fa-crop-simple"></i> 
+        <h3>UI/UX Design</h3>
+        <p>UX design is about creating a positive experience for the user, while UI design is about creating a visually appealing and intuitive interface. Both are essential for creating successful digital products.</p>
+       </div>
+       <div>
+        <i class="fa fa-wand-magic-sparkles"></i>
+        <h3>Canva</h3>
+        <p>Canva Design is a popular online graphic design tool that allows users to create a variety of designs,</p>
+       </div>
+      </div>
+    </div>
+    </section>
+    <section class="portfolio" id="Portfolio">
+        <div class="container">
+            <div class="title1">
+                <h2>What I have done so far?</h2>
+            </div>
+            <div class="work-list">
+                <div class="work">
+                    <img src="spotify.png" alt="">
+                    <div class="layer">
+                        <h3>Music App</h3>
+                        <p>This project demonstrates a comprehensive understanding of front-end web development technologies and their application in creating user-friendly digital experiences. By utilizing HTML for structure, CSS for styling, and JavaScript for interactivity, the application adapts seamlessly to various screen sizes and devices. </p>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="passOP.png" alt="">
+                    <div class="layer">
+                        <h3>Password Manager</h3>
+                        <p>This project is a secure application built with React for storing, managing, and protecting user credentials. It offers features like secure password storage, easy credential management. Users can add, edit, and delete credentials.</p>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="portfolio.png" alt="">
+                    <div class="layer">
+                        <h3>My Own Portfolio</h3>
+                        <p>This project enehances my front end development skills and makes them more efficient in the field of portfolio websites. It helps me implement all my knowledge and skills of front end development. It is a single page site and i have made it fully responsible and compatible to all devices</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+    <section class="contact" id="Contact">
+        <div class="container">
+        <div class="row1">
+            <div class="contact-left">
+                <h2>Contact Me</h2>
+                <p><i class="fas fa-paper-plane"></i> ansarjhedu@gmail.com</p>
+                <p><i class="fa fa-phone"></i> +92-3113535489</p>
+                <div class="icons">
+                    <a><i class="fa-brands fa-facebook"></i></a>
+                    <a><i class="fa-brands fa-instagram"></i></a>
+                    <a><i class="fa-brands fa-linkedin"></i></a>
+                    <a><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="contact-right">
+                <form class="form" action="submit" name="submit-to-google-sheet">
+                    <input name="Name" type="text" placeholder="Your Name" required>
+                    <input name="Email" type="email" placeholder="Your Email" required>
+                    <textarea name="Message" placeholder="Your Message" rows="6"></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+                <span id="confirmation"></span>
+            </div>
+
+        </div>
+    </div>
+    </section>
+    <footer>
+        <div class="footer">Ansar Jhedu &copy; Copyright || All rights reserved</div>
+    </footer>
+    <script src="script.js">
+      
+    </script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['<i>Programmer</i>', 'Web-Designer', 'Canva Designer', 'Web-Developer'],
+            typeSpeed: 50,
+        });
+    </script>
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbzskzx0r21ylBYd5QjLGr1hwQxVmad9leBWnO59gLu_5tIAzn_fi3Aq11uKoq3ksGJnSg/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg=document.getElementById("confirmation")
+        form.addEventListener('submit', e => {
+          e.preventDefault()
+          fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+            .then(response => {
+              msg.innerHTML="Sent Succesfullly!";
+              setTimeout(() => {
+              msg.innerHTML=" ";
+              }, 3000);
+              form.reset();
+            })
+            .catch(error => console.error('Error!', error.message))
+        })
+      </script>
+</body>
+</html>
